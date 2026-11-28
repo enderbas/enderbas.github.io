@@ -39,5 +39,3 @@ Notlar tarih sırasıyla ana sayfadaki kısa listede ve yazı arşivinde görün
 ## Yayınlama
 
 `.github/workflows/pages.yml` GitHub Pages için `_site/` klasörünü derleyip yayınlar. GitHub depo ayarlarında Pages kaynağı **GitHub Actions** olarak seçilmelidir. `CNAME` dosyası `www.enderbas.com` alan adını korur. Vercel kullanılırsa `vercel.json` aynı çıktıyı yayınlar.
-
-Bu yenilemenin görsel ve içerik kontrolü tamamlanmadan canlı siteye gönderilmemesi için çalışma `codex/site-refresh` dalında tutulur.
