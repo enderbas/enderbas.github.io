@@ -19,7 +19,8 @@ search?.addEventListener('input',()=>{
   const query=search.value.toLocaleLowerCase('tr').trim();
   let count=0;
   document.querySelectorAll('.searchable .archive-row').forEach(row=>{
-    const visible=row.textContent.toLocaleLowerCase('tr').includes(query);
+    const searchable=`${row.textContent} ${row.dataset.tags||''}`.toLocaleLowerCase('tr');
+    const visible=searchable.includes(query);
     row.hidden=!visible;
     if(visible) count++;
   });

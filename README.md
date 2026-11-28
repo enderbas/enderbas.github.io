@@ -1,6 +1,6 @@
 # enderbas.com
 
-Engin Deniz Erbaş’ın kişisel sitesi. Kaynak dosyalar bu depoda; `npm run build` statik siteyi `_site/` dizinine üretir. Eski yazıların kaynak HTML dosyaları ve URL’leri korunur; yayınlanan sayfalarda güncel menü ve görünüm kullanılır.
+Engin Deniz Erbaş’ın kişisel sitesi. Kaynak dosyalar bu depoda; `npm run build` statik siteyi `_site/` dizinine üretir. Eski yazıların kaynak HTML dosyaları korunur; yayınlanan sayfalarda kısa `/yazilar/<slug>/` adresleri ve güncel görünüm kullanılır.
 
 Türkçe sayfalar kök adreslerde, İngilizce sayfalar `/en/` altında üretilir. Dil seçici aynı içeriğin diğer dildeki adresine gider. Eski yazıların metinleri yayımlandıkları özgün dilde kalır; çevrelerindeki site arayüzü iki dilde de sunulur.
 
@@ -24,6 +24,7 @@ Ardından `http://localhost:4173` adresini açın. Node.js 22 yeterlidir; ek pak
 title: Kısa başlık
 date: 2026-11-06
 summary: Bir cümlelik özet.
+tags: c++, embedded
 ---
 
 İlk paragraf.
@@ -33,7 +34,7 @@ summary: Bir cümlelik özet.
 Devamı.
 ```
 
-Notlar tarih sırasıyla ana sayfadaki kısa listede ve yazı arşivinde görünür. RSS akışı `/feed.xml` adresinde üretilir.
+Notlar tarih sırasıyla ana sayfadaki kısa listede ve yazı arşivinde görünür. Arşiv araması başlık, yıl ve virgülle ayrılmış etiketlerde çalışır. RSS akışı `/feed.xml` adresinde üretilir.
 
 ## Yayınlama
 
