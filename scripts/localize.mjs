@@ -106,6 +106,8 @@ const translations = new Map([
   ['Projeler','Projects'],
   ['Yazılar','Writing'],
   ['Notlar','Notes'],
+  ['Şirketlere yazılım, gömülü sistem ve endüstriyel çözümler geliştiren mühendislik çözüm ortağı.','An engineering solution partner developing software, embedded systems and industrial solutions for companies.'],
+  ['Şirketlere yazılım, gömülü sistem, yapay zekâ ve endüstriyel otomasyon çözümleri geliştiriyorum. İhtiyaç analizi, sistem tasarımı ve uygulama aşamalarını uçtan uca yürütürken fikirleri çalışan ürünlere dönüştürüyorum.','I develop software, embedded systems, AI and industrial automation solutions for companies. I lead needs analysis, system design and implementation end to end, turning ideas into working products.'],
 ]);
 
 const enDate = value => new Intl.DateTimeFormat('en-US',{year:'numeric',month:'long',day:'numeric',timeZone:'UTC'}).format(new Date(value+'T00:00:00Z'));
